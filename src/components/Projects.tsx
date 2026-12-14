@@ -11,6 +11,7 @@ type Project = {
   image: string;
   githubUrl?: string;
   liveUrl?: string;
+  status?: string;
 };
 
 const projects: Project[] = [
@@ -23,6 +24,15 @@ const projects: Project[] = [
     image: `${import.meta.env.BASE_URL}images/tech-news.png`,
     githubUrl: "https://github.com/pabarn-dev/tech-news",
     liveUrl: "https://technews.pab-dev.fr/",
+  },
+  {
+    title: "La Pizzeria : commande en ligne et gestion d’une pizzeria",
+    focus: "Rôle : conception full-stack, paiement Stripe, temps réel, back-office complet",
+    description:
+      "Application de commande de pizzas à emporter avec paiement Stripe (mode test), choix du créneau, suivi en direct et carte de fidélité. Côté personnel : écran cuisine en temps réel pensé pour la tablette, tableau de bord (ventes, tendances, affluence), comptabilité avec clôtures infalsifiables, planning, pointage et fiches de paie. Sécurité : rôles, double authentification du gérant, journal d’audit. Testée avec Vitest et Playwright (ordinateur, mobile, accessibilité).",
+    tags: ["React 19", "TypeScript", "Express 5", "SQLite + Drizzle", "Stripe", "SSE", "Playwright"],
+    image: `${import.meta.env.BASE_URL}images/lapizzeria.png`,
+    status: "En cours",
   },
   {
     title: "Annuaire de restaurant",
@@ -100,7 +110,12 @@ const ProjectCard = ({ project }: { project: Project }) => {
 
   return (
     <Card className="overflow-hidden bg-card border-border transition-smooth hover:border-primary/50">
-      <div className="aspect-video overflow-hidden">
+      <div className="relative aspect-video overflow-hidden">
+        {project.status && (
+          <span className="absolute left-3 top-3 z-10 rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground shadow">
+            {project.status}
+          </span>
+        )}
         <img
           src={project.image}
           alt={project.title}
