@@ -31,7 +31,7 @@ const projects: Project[] = [
     description:
       "Application de commande de pizzas à emporter avec paiement Stripe (mode test), choix du créneau, suivi en direct et carte de fidélité. Côté personnel : écran cuisine en temps réel pensé pour la tablette, tableau de bord (ventes, tendances, affluence), comptabilité avec clôtures infalsifiables, planning, pointage et fiches de paie. Sécurité : rôles, double authentification du gérant, journal d’audit. Testée avec Vitest et Playwright (ordinateur, mobile, accessibilité).",
     tags: ["React 19", "TypeScript", "Express 5", "SQLite + Drizzle", "Stripe", "SSE", "Playwright"],
-    image: `${import.meta.env.BASE_URL}images/lapizzeria.png`,
+    image: `${import.meta.env.BASE_URL}images/visuels/lapizzeria.jpg`,
     status: "En cours",
   },
   {
