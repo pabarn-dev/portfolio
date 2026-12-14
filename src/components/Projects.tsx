@@ -42,7 +42,7 @@ const projects: Project[] = [
     tags: ["Node.js", "Express", "JWT", "Quill", "Render"],
     image: `${import.meta.env.BASE_URL}images/tech-news.png`,
     githubUrl: "https://github.com/pabarn-dev/tech-news",
-    liveUrl: "https://pabarn-dev.github.io/tech-news/",
+    liveUrl: "https://technews.pab-dev.fr/",
   },
   {
     title: "Débogage et mise en place de test pour 724events",
