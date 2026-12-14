@@ -15,6 +15,16 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Plateforme d’actualités tech avec gestion complète des articles",
+    focus: "Rôle : API REST + auth JWT + back-office admin + éditeur riche",
+    description:
+      "Application web permettant de consulter des articles classés par catégorie, avec un espace administrateur sécurisé pour créer, modifier et publier du contenu via un éditeur riche.",
+    tags: ["Node.js", "Express", "JWT", "Quill", "Render"],
+    image: `${import.meta.env.BASE_URL}images/tech-news.png`,
+    githubUrl: "https://github.com/pabarn-dev/tech-news",
+    liveUrl: "https://technews.pab-dev.fr/",
+  },
+  {
     title: "Annuaire de restaurant",
     focus: "Focus : mobile-first, responsive, animations CSS, loader",
     description:
@@ -33,16 +43,6 @@ const projects: Project[] = [
     image: `${import.meta.env.BASE_URL}images/kasa.png`,
     githubUrl: "https://github.com/pabarn-dev/Kasa",
     liveUrl: "https://pabarn-dev.github.io/Kasa/",
-  },
-  {
-    title: "Plateforme d’actualités tech avec gestion complète des articles",
-    focus: "Rôle : API REST + auth JWT + back-office admin + éditeur riche",
-    description:
-      "Application web permettant de consulter des articles classés par catégorie, avec un espace administrateur sécurisé pour créer, modifier et publier du contenu via un éditeur riche.",
-    tags: ["Node.js", "Express", "JWT", "Quill", "Render"],
-    image: `${import.meta.env.BASE_URL}images/tech-news.png`,
-    githubUrl: "https://github.com/pabarn-dev/tech-news",
-    liveUrl: "https://technews.pab-dev.fr/",
   },
   {
     title: "Débogage et mise en place de test pour 724events",
