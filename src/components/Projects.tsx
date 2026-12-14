@@ -21,7 +21,7 @@ const projects: Project[] = [
     description:
       "Application web permettant de consulter des articles classés par catégorie, avec un espace administrateur sécurisé pour créer, modifier et publier du contenu via un éditeur riche.",
     tags: ["Node.js", "Express", "JWT", "Quill", "Render"],
-    image: `${import.meta.env.BASE_URL}images/tech-news.png`,
+    image: `${import.meta.env.BASE_URL}images/visuels/technews.jpg`,
     githubUrl: "https://github.com/pabarn-dev/tech-news",
     liveUrl: "https://technews.pab-dev.fr/",
   },
@@ -40,7 +40,7 @@ const projects: Project[] = [
     description:
       "Création du site en suivant les maquettes fournies sur Figma. L'objectif de ce projet est de développer en mobile first et d'appliquer le responsive design. Parmi les demandes, création d'un loader, appliquer des animations CSS et keyframes.",
     tags: ["HTML", "CSS", "Sass"],
-    image: `${import.meta.env.BASE_URL}images/ohmyfood.webp`,
+    image: `${import.meta.env.BASE_URL}images/visuels/ohmyfood.jpg`,
     githubUrl: "https://github.com/pabarn-dev/OhMyFood",
     liveUrl: "https://pabarn-dev.github.io/OhMyFood/",
   },
@@ -50,7 +50,7 @@ const projects: Project[] = [
     description:
       "Refonte du site Web Kasa avec utilisation d'une base de données. React a été utilisé pour le front-end notamment via la création de composants modulaires, ainsi que l'utilisation du système de routes pour créer plusieurs pages. Ce fut une expérience enrichissante de concevoir et de mettre en œuvre des composants en suivant la syntaxe spécifique de React. ",
     tags: ["React", "JavaScript", "Sass"],
-    image: `${import.meta.env.BASE_URL}images/kasa.png`,
+    image: `${import.meta.env.BASE_URL}images/visuels/kasa.jpg`,
     githubUrl: "https://github.com/pabarn-dev/Kasa",
     liveUrl: "https://pabarn-dev.github.io/Kasa/",
   },
@@ -60,7 +60,7 @@ const projects: Project[] = [
     description:
       "Débogage et remise en production d’un site vitrine pour une agence événementielle. Affichage dynamique des événements (cards, modales, carrousel, pagination, filtres). Mise en place de tests unitaires.",
     tags: ["React", "JavaScript", "Jest", "SCSS"],
-    image: `${import.meta.env.BASE_URL}images/724events.png`,
+    image: `${import.meta.env.BASE_URL}images/visuels/724events.jpg`,
     githubUrl: "https://github.com/pabarn-dev/724events",
     liveUrl: "https://pabarn-dev.github.io/724events/",
   },
@@ -70,7 +70,7 @@ const projects: Project[] = [
     description:
       "Premiers pas dans l'univers HTML/CSS sur ce projet. Création d'une page responsive mobile, tablette et desktop à partir d'une maquette Figma.",
     tags: ["HTML", "CSS", "Figma"],
-    image: `${import.meta.env.BASE_URL}images/booki.webp`,
+    image: `${import.meta.env.BASE_URL}images/visuels/booki.jpg`,
     githubUrl: "https://github.com/pabarn-dev/Booki",
     liveUrl: "https://pabarn-dev.github.io/Booki/",
   },
@@ -80,7 +80,7 @@ const projects: Project[] = [
     description:
       "Intégration du front-end et du back-end via une API. Transformation du site statique en application web responsive avec React et Redux.",
     tags: ["React", "Redux", "JavaScript"],
-    image: `${import.meta.env.BASE_URL}images/argentbank.png`,
+    image: `${import.meta.env.BASE_URL}images/visuels/argentbank.jpg`,
     githubUrl: "https://github.com/pabarn-dev/Argentbank",
   },
   {
@@ -89,7 +89,7 @@ const projects: Project[] = [
     description:
       "Optimisations de la one page d'une photographe afin de la rendre plus accessible aux utilisateurs ayant une déficience visuelle grâce aux principes d'accessibilités. Le redimensionnement et la conversion des images aux bon formats, permet d'améliorer les performances d'affichages. L'objectif demandé est d'obtenir un score d'au moins 90 sur Lighthouse. Une amélioration du SEO à notamment était effectuée en ajoutant une balise meta title, en renommant les images et en contribuant les balises ALT.",
     tags: ["HTML", "CSS", "Lighthouse"],
-    image: `${import.meta.env.BASE_URL}images/carducci-projet.webp`,
+    image: `${import.meta.env.BASE_URL}images/visuels/carducci.jpg`,
     githubUrl: "https://github.com/pabarn-dev/Ninacarducci",
     liveUrl: "https://pabarn-dev.github.io/Ninacarducci",
   },
