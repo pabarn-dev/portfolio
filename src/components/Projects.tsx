@@ -36,10 +36,10 @@ const gallery = (slug: string, images: [file: string, alt: string][], video = tr
 const projects: Project[] = [
   {
     title: "Plateforme d’actualités tech avec gestion complète des articles",
-    focus: "Rôle : API REST + auth JWT + back-office admin + éditeur riche",
+    focus: "Rôle : full-stack TypeScript, API REST sécurisée, back-office, migration TypeScript",
     description:
-      "Application web permettant de consulter des articles classés par catégorie, avec un espace administrateur sécurisé pour créer, modifier et publier du contenu via un éditeur riche.",
-    tags: ["Node.js", "Express", "JWT", "Quill", "Render"],
+      "Plateforme d’actualités et de tests high-tech : articles, tests notés et comparatifs, recherche plein texte, commentaires modérés et espace d’administration avec éditeur riche (images, graphiques, sondages). Migration complète du projet vers TypeScript strict (backend, frontend, types d’API partagés et tests), sans aucun changement de comportement : réponses de l’API, base de données et écrans comparés à la version précédente. Sécurité : JWT avec refresh token, double authentification, passkeys, CSP stricte. Plus de 800 tests (Vitest, Supertest, Playwright), déploiement Docker + Caddy sur VPS.",
+    tags: ["TypeScript", "React 19", "Node.js", "Express 5", "SQLite", "Docker", "Playwright"],
     image: `${import.meta.env.BASE_URL}images/visuels/technews.jpg`,
     gallery: gallery("technews", [["01.jpg", "Accueil et actualités"], ["02.jpg", "Page d’un article"], ["04.jpg", "Test avec graphiques"], ["05.jpg", "Mode sombre"], ["mobile.jpg", "Version mobile"]]),
     githubUrl: "https://github.com/pabarn-dev/tech-news",
